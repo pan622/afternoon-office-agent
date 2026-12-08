@@ -2,6 +2,10 @@
 
 Godot 4 像素风陪伴游戏，采用 FastAPI、LLM 工具调用和本地长期记忆。
 
+## 游戏主界面
+
+<img src="docs/screenshots/00-main-office.png" alt="小狗的午后办公室游戏主界面" width="1140">
+
 ## 核心功能
 
 - 人物对话、短期上下文、SQLite 长期记忆、日期索引及日期工具调用。
@@ -38,7 +42,6 @@ Godot 逻辑测试位于 game/tests；默认禁用测试存档写入。
 ## 游戏局部画面
 
 ![小鸟](docs/screenshots/01-bird.png)
-![宝箱](docs/screenshots/02-treasure-chests.png)
 ![成就](docs/screenshots/03-achievements.png)
 
 ### 真实照片融入游戏图鉴
