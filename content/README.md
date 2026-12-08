@@ -13,3 +13,5 @@
 V1 默认图像位于 `game/assets/generated/v1/`。稳定文件名可直接覆盖；推荐使用个人配置覆盖，方便保留 AI 占位图并随时回退。
 
 API Key 不写入 JSON。复制 `backend/.env.example` 为 `backend/.env`，填写 `DEEPSEEK_API_KEY`。
+
+完整的角色身份、素材路径、动画帧布局、提示词与界面文案修改说明见 [角色定制指南](../docs/character-customization.md)。人物画像使用 `ui_assets.owner_portrait`，角色名称与设定使用 `owner.display_name`、`owner.profile`。

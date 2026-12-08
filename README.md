@@ -1,4 +1,4 @@
-# 小狗的午后办公室
+# 忆伴｜记忆型 Agent 像素陪伴游戏
 
 **把共同经历，变成下一次对话的起点。**
 
@@ -6,9 +6,11 @@
 
 项目围绕“有记忆的陪伴”展开：将现实聊天记录（微信、QQ等）、游戏对话和角色回礼事件汇入长期记忆，让角色在后续交流中回忆约定、延续话题，并结合好感度阶段表达关心。角色名称、性格、表达风格与关系背景可通过人物配置定义，人物画像、图鉴照片与文字也可替换，让角色设定与生活记忆共同塑造个性化的互动体验。
 
+当前展示以“主人与小狗”为角色示例，呈现场景互动、记忆对话和关系成长的完整体验。通过替换人物设定、提示词、角色素材与界面称呼，可以延展为朋友、同事或自定义虚拟伙伴等主题。
+
 ## 游戏主界面
 
-<img src="docs/screenshots/00-main-office.png" alt="小狗的午后办公室游戏主界面" width="1140">
+<img src="docs/screenshots/00-main-office.png" alt="忆伴游戏主界面" width="1140">
 
 ## 角色身份与关系背景可定义
 
@@ -71,6 +73,22 @@ Godot 4 负责像素场景、角色动作、界面与游戏状态；FastAPI 提�
 个人照片与文字可以成为游戏内的图鉴内容，让现实生活中的回忆融入虚拟场景。
 
 <img src="docs/screenshots/04-personal-photo-example.png" alt="真实照片融入游戏图鉴" width="640">
+
+## 如何替换角色与提示词
+
+将 `content/templates/personal_content.example.json` 复制为 `game/personal_assets/personal_content.json`，把自己的素材放入 `game/personal_assets/`，在配置中用 `res://personal_assets/...` 指向它们。
+
+| 要替换的内容 | 配置或代码路径 | 修改位置 |
+| --- | --- | --- |
+| AI 角色名称、性格、身份与关系背景 | `game/personal_assets/personal_content.json` | `owner.display_name`、`owner.profile` |
+| 人物画像、玩家形象与对话头像 | 同一份个人配置 | `ui_assets.owner_portrait`、`ui_assets.dog_player`、`ui_assets.dog_avatar` |
+| 行走、坐姿、柜前与窗前动作 | 同一份个人配置 | `ui_assets.owner_walk_right_8`、`owner_seated_right`、`owner_cabinet_12`、`owner_window_12` |
+| 图鉴照片、回忆画面和文字 | 同一份个人配置 | `items.photo_1`、`items.cg_20` 等条目的 `image`、`name`、`description` |
+| 角色提示词、记忆注入与关系阶段表达 | `backend/app/chat.py` | `ChatService._call_deepseek()` 中的 `system`，以及 `affinity_stage()` |
+| 默认角色设定与固定回复 | `backend/.env`、`backend/app/config.py` | `CHARACTER_NAME`、`CHARACTER_PROFILE`、`HARD_RULE_TRIGGER`、`HARD_RULE_REPLY`；个人配置中的 `owner.hard_rules` |
+| 游戏界面里的示例称呼、开场白与回礼文案 | `game/scripts/main.gd`、`game/scripts/owner_npc.gd`、`game/data/content.json` | 对话标签、菜单、动作描述及内容条目 |
+
+素材原路径、动画帧布局、提示词示例和修改顺序见 [角色定制指南](docs/character-customization.md)。
 
 ## 本地运行
 
