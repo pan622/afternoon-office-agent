@@ -56,17 +56,17 @@ Godot 4 负责像素场景、角色动作、界面与游戏状态；FastAPI 提�
 
 ### 小鸟互动
 
-![小鸟](docs/screenshots/01-bird.png)
+<img src="docs/screenshots/01-bird.png" alt="小鸟互动" width="640">
 
 ### 成就系统
 
-![成就](docs/screenshots/03-achievements.png)
+<img src="docs/screenshots/03-achievements.png" alt="成就系统" width="640">
 
 ### 真实照片融入游戏图鉴
 
 个人照片与文字可以成为游戏内的图鉴内容，让现实生活中的回忆融入虚拟场景。
 
-![真实照片融入图鉴](docs/screenshots/04-personal-photo-example.png)
+<img src="docs/screenshots/04-personal-photo-example.png" alt="真实照片融入游戏图鉴" width="640">
 
 ## 本地运行
 
