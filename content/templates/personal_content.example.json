@@ -1,0 +1,23 @@
+{
+  "owner": {
+    "display_name": "主人",
+    "profile": "在这里填写人物性格、口吻、关系和不能提及的内容。",
+    "hard_rules": [
+      {"contains": "爱你", "reply": "在这里填写固定回复。"}
+    ],
+    "portrait": "res://personal_assets/owner.png"
+  },
+  "ui_assets": {
+    "dog_avatar": "res://personal_assets/ui/dog_avatar.png",
+    "catalog_background": "res://personal_assets/ui/catalog.png",
+    "icon_catalog": "res://personal_assets/ui/icon_catalog.png"
+  },
+  "items": {
+    "book_dog": {"name": "自定义书名", "description": "自定义文字描述", "image": "res://personal_assets/book_dog.png"},
+    "photo_1": {"name": "自定义相框名", "description": "照片背后的故事", "image": "res://personal_assets/photo_1.png"},
+    "gift_white": {"name": "自定义礼物", "description": "礼物描述", "image": "res://personal_assets/gift_white.png"},
+    "cg_20": {"name": "回忆一", "description": "CG 的文字描述", "image": "res://personal_assets/cg_20.png"},
+    "silver": {"name": "自定义白银箱", "description": "自定义宝箱说明", "image": "res://personal_assets/chests/silver.png"},
+    "collector": {"description": "自定义成就说明", "image": "res://personal_assets/achievements/collector.png"}
+  }
+}

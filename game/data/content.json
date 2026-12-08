@@ -1,0 +1,462 @@
+{
+  "version": 1,
+  "settings": {
+    "api_base_url": "http://127.0.0.1:8000",
+    "starter_coins": 100
+  },
+  "ui_assets": {
+    "office_background": "res://assets/generated/v8/office_monitor_corrected_lamp_off.png",
+    "dog_player": "res://assets/generated/v2/dog/dog_walk_atlas.png",
+    "owner_walk_right_8": "res://assets/generated/v6/characters/owner_walk_right_8_normalized.png",
+    "owner_seated_right": "res://assets/generated/v6/characters/owner_seated_right.png",
+    "owner_cabinet_12": "res://assets/generated/v9/characters/owner_cabinet_12.png",
+    "owner_window_12": "res://assets/generated/v9/characters/owner_window_12.png",
+    "desk_chair_empty": "res://assets/generated/v7/desk_chair_empty.png",
+    "owner_portrait": "res://assets/generated/v6/characters/owner_office_portrait.png",
+    "cockatiel_cage_atlas": "res://assets/generated/v8/characters/cockatiel_cage_atlas_v2.png",
+    "cockatiel": "res://assets/generated/v6/characters/cockatiel.png",
+    "birdcage": "res://assets/generated/v7/birdcage_empty.png",
+    "bird_perch": "res://assets/generated/v9/characters/bird_perch.png",
+    "accept_button": "res://assets/generated/v9/ui/accept_button.png",
+    "bird_chirp": "",
+    "shooter_atlas": "",
+    "shooter_extra_atlas": "",
+    "open_book": "res://assets/generated/v3/ui/open_book.png",
+    "dialogue_background": "res://assets/generated/v1/ui/dialogue.png",
+    "catalog_background": "res://assets/generated/v1/ui/catalog.png",
+    "shop_background": "res://assets/generated/v1/ui/shop.png",
+    "affinity_background": "res://assets/generated/v1/ui/affinity.png",
+    "achievements_background": "res://assets/generated/v1/ui/achievements.png",
+    "dog_avatar": "res://assets/generated/v1/ui/dog_avatar.png",
+    "icon_catalog": "res://assets/generated/v1/icons/catalog.png",
+    "icon_affinity": "res://assets/generated/v1/icons/affinity.png",
+    "icon_shop": "res://assets/generated/v1/icons/shop.png",
+    "icon_achievements": "res://assets/generated/v1/icons/achievements.png",
+    "cg_locked": "res://assets/generated/v1/cg/locked_placeholder.png"
+  },
+  "gifts": [
+    {
+      "id": "gift_white",
+      "name": "奶油布袋",
+      "rarity": "white",
+      "affinity": 2,
+      "description": "带着熟悉气味的柔软小布袋。",
+      "image": "res://assets/generated/v1/items/gift_white.png"
+    },
+    {
+      "id": "gift_purple",
+      "name": "紫晶项圈",
+      "rarity": "purple",
+      "affinity": 4,
+      "description": "轻轻一碰，紫晶吊坠便映出温柔的光。",
+      "image": "res://assets/generated/v1/items/gift_purple.png"
+    },
+    {
+      "id": "gift_gold",
+      "name": "金色音乐盒",
+      "rarity": "gold",
+      "affinity": 6,
+      "description": "胡桃木与黄金拼成的小骨头音乐盒。",
+      "image": "res://assets/generated/v1/items/gift_gold.png"
+    },
+    {
+      "id": "gift_red",
+      "name": "红宝石心牌",
+      "rarity": "red",
+      "affinity": 8,
+      "description": "最稀有也最真诚的礼物。",
+      "image": "res://assets/generated/v1/items/gift_red.png"
+    },
+    {
+      "id": "gift_owner_letter",
+      "name": "小狗写给主人的信",
+      "rarity": "white",
+      "affinity": 2,
+      "description": "字迹歪歪扭扭，却认真写满了想和主人一起做的事。",
+      "image": "res://assets/generated/v1/items/return_20.png"
+    },
+    {
+      "id": "gift_memory_key",
+      "name": "回忆柜的小钥匙",
+      "rarity": "white",
+      "affinity": 2,
+      "description": "一把温暖的旧钥匙，据说可以打开存放共同回忆的抽屉。",
+      "image": "res://assets/generated/v1/items/return_40.png"
+    },
+    {
+      "id": "gift_paw_badge",
+      "name": "星爪纪念徽章",
+      "rarity": "purple",
+      "affinity": 4,
+      "description": "一枚刻着星星与爪印的徽章，背面留着主人的简短祝福。",
+      "image": "res://assets/generated/v1/items/return_60.png"
+    },
+    {
+      "id": "gift_firefly_frame",
+      "name": "萤火珍藏框",
+      "rarity": "purple",
+      "affinity": 4,
+      "description": "相框里封存着萤火般的微光，适合摆在主人每天都能看见的地方。",
+      "image": "res://assets/generated/v1/items/return_80.png"
+    },
+    {
+      "id": "gift_eternal_promise",
+      "name": "永远的约定",
+      "rarity": "red",
+      "affinity": 8,
+      "description": "郑重保存的约定，无论过多久都不会褪色。",
+      "image": "res://assets/generated/v1/items/return_100.png"
+    }
+  ],
+  "chests": [
+    {
+      "id": "silver",
+      "name": "白银箱",
+      "price": 30,
+      "weights": {
+        "red": 0,
+        "gold": 8,
+        "purple": 25,
+        "white": 67
+      },
+      "image": "res://assets/generated/v1/chests/silver.png"
+    },
+    {
+      "id": "gold",
+      "name": "黄金箱",
+      "price": 90,
+      "weights": {
+        "red": 5,
+        "gold": 20,
+        "purple": 40,
+        "white": 35
+      },
+      "image": "res://assets/generated/v1/chests/gold.png"
+    },
+    {
+      "id": "legend",
+      "name": "传奇箱",
+      "price": 240,
+      "weights": {
+        "red": 20,
+        "gold": 50,
+        "purple": 30,
+        "white": 0
+      },
+      "image": "res://assets/generated/v1/chests/legend.png"
+    }
+  ],
+  "collections": [
+    {
+      "id": "book_dog",
+      "category": "scene",
+      "name": "《如何和小狗快乐玩耍》",
+      "description": "书页边缘有被爪子碰过的痕迹。",
+      "image": "res://assets/generated/v1/items/book_dog.png"
+    },
+    {
+      "id": "book_dwarf",
+      "category": "scene",
+      "name": "矮人笑话（1/3）",
+      "description": "塞壬，各位都知道吧?\n说是这个世界的塞壬会通过歌声蛊惑船员跳海，\n至于是这个情报的来源......是个矮人，他当时没跳下去......",
+      "image": "res://assets/generated/v4/books/book_dwarf_clean.png"
+    },
+    {
+      "id": "book_dwarf_2",
+      "category": "scene",
+      "name": "矮人笑话（2/3）",
+      "description": "一个矮人，一个精灵和一个人类勇者站在海边吹海风。\n矮人问精灵:你会冶炼么?\n精灵:不会。\n矮人:那你就失去了一半生命。\n矮人又问勇者:你会机械么?\n勇者:不会。\n矮人:那你就失去了大部分生命。\n突然，海水涨了个小潮，矮人失去了全部的生命",
+      "image": "res://assets/generated/v4/books/book_dwarf_clean.png"
+    },
+    {
+      "id": "book_dwarf_3",
+      "category": "scene",
+      "name": "矮人笑话（3/3）",
+      "description": "矮人找了很久都没找到矮人笑话\n究竟在哪里传播\n图书管理员说他一般把那玩意放\n在书架第三层",
+      "image": "res://assets/generated/v4/books/book_dwarf_clean.png"
+    },
+    {
+      "id": "book_cannibal",
+      "category": "scene",
+      "name": "食人族笑话（1/3）",
+      "description": "为什么食人族是中式教育？\n因为他们总把别人的孩子挂在嘴边。",
+      "image": "res://assets/generated/v4/books/book_cannibal_clean.png"
+    },
+    {
+      "id": "book_cannibal_2",
+      "category": "scene",
+      "name": "食人族笑话（2/3）",
+      "description": "饭后，食人族说打包，随后提心吊胆的走了。",
+      "image": "res://assets/generated/v4/books/book_cannibal_clean.png"
+    },
+    {
+      "id": "book_cannibal_3",
+      "category": "scene",
+      "name": "食人族笑话（3/3）",
+      "description": "食人族吃到闹肚子的人会说什么\n——还是流心的",
+      "image": "res://assets/generated/v4/books/book_cannibal_clean.png"
+    },
+    {
+      "id": "photo_1",
+      "category": "scene",
+      "name": "回忆相框 1",
+      "description": "可通过个人配置替换为自己的照片与回忆。",
+      "image": "res://assets/generated/v1/cg/locked_placeholder.png"
+    },
+    {
+      "id": "photo_2",
+      "category": "scene",
+      "name": "回忆相框 2",
+      "description": "可通过个人配置替换为自己的照片与回忆。",
+      "image": "res://assets/generated/v1/cg/locked_placeholder.png"
+    },
+    {
+      "id": "photo_3",
+      "category": "scene",
+      "name": "灯下的空椅",
+      "description": "灯还亮着，毯子和玩具都在等熟悉的人回来。",
+      "image": "res://assets/generated/v1/items/photo_3.png"
+    },
+    {
+      "id": "photo_4",
+      "category": "scene",
+      "name": "萤火庭院",
+      "description": "小狗在暮色里追着缓慢亮起的萤火。",
+      "image": "res://assets/generated/v1/items/photo_4.png"
+    },
+    {
+      "id": "photo_5",
+      "category": "scene",
+      "name": "书桌上的下午",
+      "description": "两杯热饮、一本书和桌沿的一只小爪子。",
+      "image": "res://assets/generated/v1/items/photo_5.png"
+    },
+    {
+      "id": "shelf_1",
+      "category": "scene",
+      "name": "黄铜小望远镜",
+      "description": "调节钮被做成了小小的爪印。",
+      "image": "res://assets/generated/v1/items/shelf_1.png"
+    },
+    {
+      "id": "shelf_2",
+      "category": "scene",
+      "name": "围巾小狗摆件",
+      "description": "奶油色陶瓷小狗围着酒红色围巾。",
+      "image": "res://assets/generated/v1/items/shelf_2.png"
+    },
+    {
+      "id": "shelf_3",
+      "category": "scene",
+      "name": "书房雪景球",
+      "description": "玻璃球里有一盏永远亮着的书房灯。",
+      "image": "res://assets/generated/v1/items/shelf_3.png"
+    },
+    {
+      "id": "gift_white",
+      "category": "scene",
+      "name": "奶油布袋",
+      "description": "从箱子里获得的白色品质礼物。",
+      "image": "res://assets/generated/v1/items/gift_white.png"
+    },
+    {
+      "id": "gift_purple",
+      "category": "scene",
+      "name": "紫晶项圈",
+      "description": "从箱子里获得的紫色品质礼物。",
+      "image": "res://assets/generated/v1/items/gift_purple.png"
+    },
+    {
+      "id": "gift_gold",
+      "category": "scene",
+      "name": "金色音乐盒",
+      "description": "从箱子里获得的金色品质礼物。",
+      "image": "res://assets/generated/v1/items/gift_gold.png"
+    },
+    {
+      "id": "gift_red",
+      "category": "scene",
+      "name": "红宝石心牌",
+      "description": "从箱子里获得的红色品质礼物。",
+      "image": "res://assets/generated/v1/items/gift_red.png"
+    },
+    {
+      "id": "gift_owner_letter",
+      "category": "scene",
+      "name": "小狗写给主人的信",
+      "description": "字迹歪歪扭扭，却认真写满了想和主人一起做的事。",
+      "image": "res://assets/generated/v1/items/return_20.png"
+    },
+    {
+      "id": "gift_memory_key",
+      "category": "scene",
+      "name": "回忆柜的小钥匙",
+      "description": "一把温暖的旧钥匙，据说可以打开存放共同回忆的抽屉。",
+      "image": "res://assets/generated/v1/items/return_40.png"
+    },
+    {
+      "id": "gift_paw_badge",
+      "category": "scene",
+      "name": "星爪纪念徽章",
+      "description": "一枚刻着星星与爪印的徽章，背面留着主人的简短祝福。",
+      "image": "res://assets/generated/v1/items/return_60.png"
+    },
+    {
+      "id": "gift_firefly_frame",
+      "category": "scene",
+      "name": "萤火珍藏框",
+      "description": "相框里封存着萤火般的微光，适合摆在主人每天都能看见的地方。",
+      "image": "res://assets/generated/v1/items/return_80.png"
+    },
+    {
+      "id": "gift_eternal_promise",
+      "category": "scene",
+      "name": "永远的约定",
+      "description": "郑重保存的约定，无论过多久都不会褪色。",
+      "image": "res://assets/generated/v1/items/return_100.png"
+    },
+    {
+      "id": "return_20",
+      "category": "mystery",
+      "name": "爪印小纸条",
+      "description": "一张带着熟悉笔迹与小小爪印的纸条。",
+      "dialogue": "我把这张一直珍藏的小纸条送给你。希望你看到它时，也会想起我们一起度过的下午。",
+      "image": "res://assets/generated/v1/items/return_20.png"
+    },
+    {
+      "id": "return_40",
+      "category": "mystery",
+      "name": "心爪旧钥匙",
+      "description": "一把可以打开回忆柜的旧钥匙，钥匙柄上刻着心形爪印。",
+      "dialogue": "这把钥匙交给你。它打开的不只是抽屉，也是我们慢慢积攒起来的回忆。",
+      "image": "res://assets/generated/v1/items/return_40.png"
+    },
+    {
+      "id": "return_60",
+      "category": "mystery",
+      "name": "星爪纪念徽章",
+      "description": "一枚刻着星星与爪印的徽章，背面留着主人的简短祝福。",
+      "dialogue": "这是给你的纪念徽章。我觉得它很适合你，所以特意留到了今天。",
+      "image": "res://assets/generated/v1/items/return_60.png"
+    },
+    {
+      "id": "return_80",
+      "category": "mystery",
+      "name": "萤火珍藏框",
+      "description": "相框里的微光像萤火一样缓慢闪烁。",
+      "dialogue": "我想把这份微光送给你。即使房间安静下来，它也会替我陪着你。",
+      "image": "res://assets/generated/v1/items/return_80.png"
+    },
+    {
+      "id": "return_100",
+      "category": "mystery",
+      "name": "永远的约定",
+      "description": "被认真保存下来的约定，无论多久都不会褪色。",
+      "dialogue": "这是我最认真准备的礼物。谢谢你一直陪在这里——以后，也请继续留在我身边。",
+      "image": "res://assets/generated/v1/items/return_100.png"
+    }
+  ],
+  "cgs": [
+    {
+      "id": "cg_20",
+      "threshold": 20,
+      "name": "靠近",
+      "description": "第一段回忆仍在等待正式画面。",
+      "image": "res://assets/generated/v1/cg/locked_placeholder.png"
+    },
+    {
+      "id": "cg_40",
+      "threshold": 40,
+      "name": "陪伴",
+      "description": "第二段回忆仍在等待正式画面。",
+      "image": "res://assets/generated/v1/cg/locked_placeholder.png"
+    },
+    {
+      "id": "cg_60",
+      "threshold": 60,
+      "name": "信任",
+      "description": "第三段回忆仍在等待正式画面。",
+      "image": "res://assets/generated/v1/cg/locked_placeholder.png"
+    },
+    {
+      "id": "cg_80",
+      "threshold": 80,
+      "name": "珍惜",
+      "description": "第四段回忆仍在等待正式画面。",
+      "image": "res://assets/generated/v1/cg/locked_placeholder.png"
+    },
+    {
+      "id": "cg_100",
+      "threshold": 100,
+      "name": "永远",
+      "description": "第五段回忆仍在等待正式画面。",
+      "image": "res://assets/generated/v1/cg/locked_placeholder.png"
+    }
+  ],
+  "achievements": [
+    {
+      "id": "full_heart",
+      "name": "爱心满分",
+      "description": "好感度首次达到 100。",
+      "image": "res://assets/generated/v1/achievements/full_heart.png"
+    },
+    {
+      "id": "boss_win",
+      "name": "嘴唇！？",
+      "description": "首次击败嘴唇 Boss。",
+      "image": "res://assets/generated/v1/achievements/boss_win.png"
+    },
+    {
+      "id": "collector",
+      "name": "收集之王",
+      "description": "解锁所有非神秘图鉴。",
+      "image": "res://assets/generated/v1/achievements/collector.png"
+    }
+  ],
+  "minigame": {
+    "playfield_left": 256,
+    "playfield_right": 896,
+    "player_speed": 450,
+    "starting_health": 5,
+    "spawn_interval_start": 1.05,
+    "spawn_interval_min": 0.52,
+    "boss_score": 250,
+    "boss_hp": 65,
+    "boss_hover_y": 132,
+    "boss_horizontal_range": 245,
+    "boss_heart_interval": 1.0,
+    "boss_heart_scale": 1.5,
+    "enemy_speed_scale": 0.68,
+    "powerup_drop_rate": 0.2,
+    "enemy_scores": {
+      "arm": 10,
+      "leg": 15,
+      "belly": 25,
+      "chest": 20,
+      "butt": 30,
+      "lips": 200
+    },
+    "coin_tiers": [
+      {
+        "score": 0,
+        "coins": 20
+      },
+      {
+        "score": 100,
+        "coins": 50
+      },
+      {
+        "score": 250,
+        "coins": 100
+      },
+      {
+        "score": 500,
+        "coins": 180
+      },
+      {
+        "score": 800,
+        "coins": 300
+      }
+    ]
+  }
+}
